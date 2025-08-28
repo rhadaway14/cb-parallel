@@ -1,0 +1,8 @@
+com\example\criteria\core\CriteriaService.class
+com\example\criteria\App$CbProps.class
+com\example\criteria\core\CriteriaService$CriteriaDecision.class
+com\example\criteria\model\CriteriaRequest.class
+com\example\criteria\api\CriteriaController.class
+com\example\criteria\core\CriteriaService$CriteriaResult.class
+com\example\criteria\App.class
+com\example\criteria\core\CriteriaService$CriteriaSpec.class
